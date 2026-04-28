@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+backend/assets/fonts/
+
+node_modules/
+dist/
+.vite/
+
+.DS_Store
